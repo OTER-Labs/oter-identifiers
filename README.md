@@ -7,7 +7,7 @@ OTER token to take part in votes.
 
 OTER runs on Stokenet, the Radix test network, with test tokens. It is not live on Radix mainnet. The sheets
 hold for version 1 of the identifiers, and each one names its version and its networks at the top. Test
-deployments are replaced from time to time and use shorter times and lower thresholds than the defaults in the
+deployments are replaced from time to time and can use shorter times and lower thresholds than the defaults in the
 sheets, so read the values in force from the oracle.
 
 The sheets describe how the contracts work and how voters decide. They are not financial or legal advice, and

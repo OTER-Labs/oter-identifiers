@@ -36,7 +36,8 @@ The oracle calls three methods:
 - `interpret_request_in_vote_round_snapshot`, after a vote;
 - `get_invalid_outcome_hex`, when a request is closed at the round cap.
 
-Staking also calls `get_oracle` when it gives the identifier a name.
+When staking gives the identifier a name, it also calls `get_oracle`, and `get_registry` on a consultation or
+election identifier and `get_verifier_terms` on a yes/no one.
 
 The [documentation](https://docs.oter.io/docs/protocol/identifiers#for-builders) describes them. The
 existing sheets show how each identifier reads a vote.
